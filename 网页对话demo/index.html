@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D 模型骨骼动画 + 对话面板</title>
+    <link rel="stylesheet" href="cc/cc.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.158.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <!-- 侧边按钮 -->
+    <div id="sidebar">
+        <button class="side-btn" id="docBtn">Three.js 文档</button>
+        <button class="side-btn" id="codeBtn">示例代码</button>
+        <button class="side-btn" id="videoBtn">教程视频</button>
+        <button class="side-btn" id="modelBtn">模型下载</button>
+        <!-- 已删除动画控制按钮：playAnim、pauseAnim、loopAnim -->
+    </div>
+
+    <!-- 对话面板 -->
+    <div id="chat-panel">
+        <div id="chat-header">AI 助手 (可拖动)</div>
+        <div id="chat-messages"></div>
+        <div id="chat-input-area">
+            <input type="text" id="chat-input" placeholder="输入问题...">
+            <button id="send-btn">发送</button>
+        </div>
+    </div>
+
+    <!-- 3D 渲染容器 -->
+    <div id="canvas-container"></div>
+
+    <!-- 模块化 JS 引入 -->
+    <script type="module" src="cc/cc.js"></script>
+</body>
+</html>

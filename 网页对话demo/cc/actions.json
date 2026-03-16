@@ -1,0 +1,24 @@
+{
+  "animations": [
+    {
+      "name": "comehere",
+      "description": "让用户过来的动作"
+    },
+    {
+      "name": "angry",
+      "description": "生气的动作"
+    },
+    {
+      "name": "dance",
+      "description": "开心跳舞的动作"
+    },
+    {
+      "name": "wave",
+      "description": "挥手再见的动作"
+    },
+    {
+      "name": "nod",
+      "description": "点头同意的动作"
+    }
+  ]
+}
